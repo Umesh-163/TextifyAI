@@ -61,7 +61,7 @@ explainer = LimeTextExplainer(class_names=predictor.class_names)
 @app.route("/")
 def home():
     return jsonify({
-        "message": "🎉 Genre Classifier API is running!",
+        "message": "🎉 TexityAI API is running!",
         "endpoints": {
             "predict": "POST /predict",
             "explain": "POST /explain (shows chart)",
@@ -146,7 +146,7 @@ def explain():
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Genre Explanation</title>
+    <title>TextifyAI Explanation</title>
     <style>
         :root {
             --bg-dark: #0f172a;
@@ -343,7 +343,7 @@ def explain():
         <div class="card">
             <div class="card-header">
                 <h1 class="card-title">
-                    <span>🧠</span> Genre Explanation
+                    <span>🧠</span> TextifyAI Explanation
                 </h1>
                 <div class="genre-badge">{{ genre }}</div>
             </div>
